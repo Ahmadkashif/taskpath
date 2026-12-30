@@ -1,0 +1,50 @@
+[
+  {"id": "story", "name": "Read the top news story",
+   "before": {"name": "Read the top news story", "start": "before/home.html", "steps": [
+     {"say": "Open the heat wave story", "do": "press",
+      "target": ["#page a[href='news.html']", "#page a[href='news.html']:has(img)"],
+      "expect": {"url": "news.html"}}]},
+   "after": {"name": "Read the top news story", "start": "after/home.html", "steps": [
+     {"say": "Open the heat wave story", "do": "press",
+      "target": ["#content a[href='news.html#story1']", "#content a.more[href='news.html#story1']"],
+      "expect": {"url": "news.html#story1"}}]}},
+  {"id": "tickets", "name": "Find the ticket page",
+   "before": {"name": "Find the ticket page", "start": "before/home.html", "steps": [
+     {"say": "Open Tickets", "do": "press",
+      "target": ["a[href*='tickets.html']:has(img[name=nav_facts])", "#page a[href='tickets.html']"],
+      "expect": {"url": "tickets.html"}}]},
+   "after": {"name": "Find the ticket page", "start": "after/home.html", "steps": [
+     {"say": "Open Tickets", "do": "press",
+      "target": ["#nav a[href='tickets.html']", "#content a[href='tickets.html']"],
+      "expect": {"url": "tickets.html"}}]}},
+  {"id": "topic", "name": "Jump to the Education topic",
+   "before": {"name": "Jump to the Education topic", "start": "before/home.html", "steps": [
+     {"say": "Choose Education in the quick menu", "do": "choose", "target": "#page select",
+      "value": "Education", "expect": {"url": "offsite.html"}}]},
+   "after": {"name": "Jump to the Education topic", "start": "after/home.html", "steps": [
+     {"say": "Choose Education in the quick menu", "do": "choose", "target": "#qkmenu", "value": "Education"},
+     {"say": "Press Go", "do": "press", "target": "#qkmenu ~ input[type=submit]", "expect": {"url": "offsite.html"}}]}},
+  {"id": "survey", "name": "Vote in the city survey",
+   "before": {"name": "Vote in the city survey", "start": "before/home.html", "steps": [
+     {"say": "Open the survey", "do": "press",
+      "target": ["a[href*='survey.html']:has(img[name=nav_survey])", "#page a[href='survey.html']"],
+      "expect": {"url": "survey.html"}},
+     {"say": "Pick Grand Park", "do": "check", "target": "input[name=res][value='3']"},
+     {"say": "Pick Vienna as the greenest city", "do": "choose", "target": "select[name=cc]", "value": "Austria, Vienna"},
+     {"say": "Pick the title Mrs.", "do": "check", "target": "input[name=t][value=mrs]"},
+     {"say": "Type a name", "do": "type", "target": "#n", "value": "Test Person"},
+     {"say": "Type an email address", "do": "type", "target": "#em", "value": "test@example.com"},
+     {"say": "Type it again", "do": "type", "target": "#ev", "value": "test@example.com"},
+     {"say": "Send the form", "do": "press", "target": "#submit", "expect": {"text": "Submission Completed"}}]},
+   "after": {"name": "Vote in the city survey", "start": "after/home.html", "steps": [
+     {"say": "Open the survey", "do": "press",
+      "target": ["#nav a[href='survey.html']", "#content a[href='survey.html']"],
+      "expect": {"url": "survey.html"}},
+     {"say": "Pick Grand Park", "do": "check", "target": "#gp"},
+     {"say": "Pick Vienna as the greenest city", "do": "choose", "target": "#cc", "value": "Vienna, Austria"},
+     {"say": "Pick the title Mrs.", "do": "check", "target": "#mrs"},
+     {"say": "Type a name", "do": "type", "target": "#n", "value": "Test Person"},
+     {"say": "Type an email address", "do": "type", "target": "#em", "value": "test@example.com"},
+     {"say": "Type it again", "do": "type", "target": "#ev", "value": "test@example.com"},
+     {"say": "Send the form", "do": "press", "target": "#submit", "expect": {"text": "Submission Completed"}}]}}
+]
