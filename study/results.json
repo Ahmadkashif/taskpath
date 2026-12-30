@@ -1,0 +1,1076 @@
+{
+ "pages": {
+  "rows": [
+   {
+    "page": "before/home.html",
+    "w3c_fail": [
+     "2.1.1",
+     "2.4.7",
+     "3.2.1",
+     "3.2.2"
+    ],
+    "taskpath_fail": [
+     "2.1.1",
+     "2.4.7",
+     "3.2.1",
+     "3.2.2"
+    ],
+    "axe_fail": [],
+    "axe_all": {
+     "color-contrast": 2,
+     "html-has-lang": 1,
+     "image-alt": 33,
+     "landmark-one-main": 1,
+     "link-name": 7,
+     "region": 22,
+     "select-name": 1
+    },
+    "thrown": 14,
+    "stops": 42,
+    "unseen": [],
+    "early": 1
+   },
+   {
+    "page": "before/news.html",
+    "w3c_fail": [
+     "2.1.1",
+     "2.4.7",
+     "3.2.1",
+     "3.2.2"
+    ],
+    "taskpath_fail": [
+     "2.1.1",
+     "2.4.7",
+     "3.2.1",
+     "3.2.2"
+    ],
+    "axe_fail": [],
+    "axe_all": {
+     "html-has-lang": 1,
+     "image-alt": 39,
+     "landmark-one-main": 1,
+     "link-name": 4,
+     "region": 6,
+     "select-name": 1
+    },
+    "thrown": 4,
+    "stops": 45,
+    "unseen": [],
+    "early": 1
+   },
+   {
+    "page": "before/tickets.html",
+    "w3c_fail": [
+     "2.1.1",
+     "2.4.7",
+     "3.2.1",
+     "3.2.2"
+    ],
+    "taskpath_fail": [
+     "2.1.1",
+     "2.4.7",
+     "3.2.1",
+     "3.2.2"
+    ],
+    "axe_fail": [],
+    "axe_all": {
+     "color-contrast": 9,
+     "empty-table-header": 1,
+     "html-has-lang": 1,
+     "image-alt": 26,
+     "landmark-one-main": 1,
+     "link-name": 4,
+     "region": 6,
+     "select-name": 1
+    },
+    "thrown": 4,
+    "stops": 42,
+    "unseen": [],
+    "early": 1
+   },
+   {
+    "page": "before/survey.html",
+    "w3c_fail": [
+     "2.1.1",
+     "2.4.7",
+     "3.2.1",
+     "3.2.2"
+    ],
+    "taskpath_fail": [
+     "2.1.1",
+     "2.4.7",
+     "3.2.1",
+     "3.2.2"
+    ],
+    "axe_fail": [],
+    "axe_all": {
+     "html-has-lang": 1,
+     "image-alt": 24,
+     "label": 11,
+     "landmark-one-main": 1,
+     "link-name": 4,
+     "region": 20,
+     "select-name": 2
+    },
+    "thrown": 4,
+    "stops": 49,
+    "unseen": [],
+    "early": 1
+   },
+   {
+    "page": "after/home.html",
+    "w3c_fail": [],
+    "taskpath_fail": [],
+    "axe_fail": [],
+    "axe_all": {
+     "landmark-one-main": 1,
+     "region": 14
+    },
+    "thrown": 0,
+    "stops": 57,
+    "unseen": [],
+    "early": 0
+   },
+   {
+    "page": "after/news.html",
+    "w3c_fail": [],
+    "taskpath_fail": [],
+    "axe_fail": [],
+    "axe_all": {
+     "landmark-one-main": 1,
+     "region": 14
+    },
+    "thrown": 0,
+    "stops": 52,
+    "unseen": [],
+    "early": 0
+   },
+   {
+    "page": "after/tickets.html",
+    "w3c_fail": [],
+    "taskpath_fail": [],
+    "axe_fail": [],
+    "axe_all": {
+     "landmark-one-main": 1,
+     "region": 14
+    },
+    "thrown": 0,
+    "stops": 48,
+    "unseen": [],
+    "early": 0
+   },
+   {
+    "page": "after/survey.html",
+    "w3c_fail": [],
+    "taskpath_fail": [],
+    "axe_fail": [],
+    "axe_all": {
+     "empty-table-header": 1,
+     "label-title-only": 1,
+     "landmark-one-main": 1,
+     "region": 23
+    },
+    "thrown": 0,
+    "stops": 55,
+    "unseen": [],
+    "early": 0
+   }
+  ],
+  "taskpath": {
+   "found": 16,
+   "missed": 0,
+   "false_alarm": 0,
+   "right_pass": 24
+  },
+  "axe": {
+   "found": 0,
+   "missed": 16,
+   "false_alarm": 0,
+   "right_pass": 24
+  }
+ },
+ "tasks": {
+  "story/before": {
+   "task": "Read the top news story",
+   "mouse_ok": true,
+   "mouse_stopped_at": null,
+   "steps": [
+    {
+     "say": "Open the heat wave story",
+     "status": "blocked",
+     "reason": "thrown",
+     "warnings": [],
+     "control": "Heat wave linked to temperatures",
+     "selector": "#page a[href='news.html']",
+     "tabs": 19,
+     "keys": [
+      "Enter"
+     ],
+     "url": "http://127.0.0.1:34629/before/home.html",
+     "criteria": [
+      "2.1.1",
+      "2.4.7",
+      "3.2.1"
+     ]
+    }
+   ],
+   "blocked_at": 1
+  },
+  "story/after": {
+   "task": "Read the top news story",
+   "mouse_ok": true,
+   "mouse_stopped_at": null,
+   "steps": [
+    {
+     "say": "Open the heat wave story",
+     "status": "ok",
+     "reason": "",
+     "warnings": [],
+     "control": "Heat wave linked to temperatures",
+     "selector": "#content a[href='news.html#story1']",
+     "tabs": 20,
+     "keys": [
+      "Enter"
+     ],
+     "url": "http://127.0.0.1:34629/after/home.html",
+     "criteria": []
+    }
+   ],
+   "blocked_at": null
+  },
+  "tickets/before": {
+   "task": "Find the ticket page",
+   "mouse_ok": true,
+   "mouse_stopped_at": null,
+   "steps": [
+    {
+     "say": "Open Tickets",
+     "status": "blocked",
+     "reason": "thrown",
+     "warnings": [],
+     "control": "nav_facts.gif",
+     "selector": "a[href*='tickets.html']:has(img[name=nav_facts])",
+     "tabs": 17,
+     "keys": [
+      "Enter"
+     ],
+     "url": "http://127.0.0.1:34629/before/home.html",
+     "criteria": [
+      "2.1.1",
+      "2.4.7",
+      "3.2.1"
+     ]
+    }
+   ],
+   "blocked_at": 1
+  },
+  "tickets/after": {
+   "task": "Find the ticket page",
+   "mouse_ok": true,
+   "mouse_stopped_at": null,
+   "steps": [
+    {
+     "say": "Open Tickets",
+     "status": "ok",
+     "reason": "",
+     "warnings": [],
+     "control": "TICKETS",
+     "selector": "#nav a[href='tickets.html']",
+     "tabs": 18,
+     "keys": [
+      "Enter"
+     ],
+     "url": "http://127.0.0.1:34629/after/home.html",
+     "criteria": []
+    }
+   ],
+   "blocked_at": null
+  },
+  "topic/before": {
+   "task": "Jump to the Education topic",
+   "mouse_ok": true,
+   "mouse_stopped_at": null,
+   "steps": [
+    {
+     "say": "Choose Education in the quick menu",
+     "status": "hard",
+     "reason": "",
+     "warnings": [
+      "early"
+     ],
+     "control": "select",
+     "selector": "#page select",
+     "tabs": 14,
+     "keys": [
+      "Alt+ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "Enter"
+     ],
+     "url": "http://127.0.0.1:34629/before/home.html",
+     "criteria": [
+      "3.2.2"
+     ]
+    }
+   ],
+   "blocked_at": null
+  },
+  "topic/after": {
+   "task": "Jump to the Education topic",
+   "mouse_ok": true,
+   "mouse_stopped_at": null,
+   "steps": [
+    {
+     "say": "Choose Education in the quick menu",
+     "status": "ok",
+     "reason": "",
+     "warnings": [],
+     "control": "Explore Site by Topic:",
+     "selector": "#qkmenu",
+     "tabs": 15,
+     "keys": [
+      "ArrowDown",
+      "ArrowDown"
+     ],
+     "url": "http://127.0.0.1:34629/after/home.html",
+     "criteria": []
+    },
+    {
+     "say": "Press Go",
+     "status": "ok",
+     "reason": "",
+     "warnings": [],
+     "control": "Go",
+     "selector": "#qkmenu ~ input[type=submit]",
+     "tabs": 1,
+     "keys": [
+      "Enter"
+     ],
+     "url": "http://127.0.0.1:34629/after/home.html",
+     "criteria": []
+    }
+   ],
+   "blocked_at": null
+  },
+  "survey/before": {
+   "task": "Vote in the city survey",
+   "mouse_ok": true,
+   "mouse_stopped_at": null,
+   "steps": [
+    {
+     "say": "Open the survey",
+     "status": "blocked",
+     "reason": "thrown",
+     "warnings": [],
+     "control": "nav_survey.gif",
+     "selector": "a[href*='survey.html']:has(img[name=nav_survey])",
+     "tabs": 18,
+     "keys": [
+      "Enter"
+     ],
+     "url": "http://127.0.0.1:34629/before/home.html",
+     "criteria": [
+      "2.1.1",
+      "2.4.7",
+      "3.2.1"
+     ]
+    },
+    {
+     "say": "Pick Grand Park",
+     "status": "ok",
+     "reason": "",
+     "warnings": [],
+     "control": "res",
+     "selector": "input[name=res][value='3']",
+     "tabs": 19,
+     "keys": [
+      "Space",
+      "ArrowDown",
+      "ArrowDown"
+     ],
+     "url": "http://127.0.0.1:34629/before/survey.html",
+     "criteria": []
+    },
+    {
+     "say": "Pick Vienna as the greenest city",
+     "status": "ok",
+     "reason": "",
+     "warnings": [],
+     "control": "cc",
+     "selector": "select[name=cc]",
+     "tabs": 1,
+     "keys": [
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown"
+     ],
+     "url": "http://127.0.0.1:34629/before/survey.html",
+     "criteria": []
+    },
+    {
+     "say": "Pick the title Mrs.",
+     "status": "ok",
+     "reason": "",
+     "warnings": [],
+     "control": "t",
+     "selector": "input[name=t][value=mrs]",
+     "tabs": 1,
+     "keys": [
+      "Space",
+      "ArrowDown"
+     ],
+     "url": "http://127.0.0.1:34629/before/survey.html",
+     "criteria": []
+    },
+    {
+     "say": "Type a name",
+     "status": "ok",
+     "reason": "",
+     "warnings": [],
+     "control": "n",
+     "selector": "#n",
+     "tabs": 2,
+     "keys": [
+      "type 'Test Person'"
+     ],
+     "url": "http://127.0.0.1:34629/before/survey.html",
+     "criteria": []
+    },
+    {
+     "say": "Type an email address",
+     "status": "hard",
+     "reason": "",
+     "warnings": [
+      "order"
+     ],
+     "control": "em",
+     "selector": "#em",
+     "tabs": 53,
+     "keys": [
+      "type 'test@example.com'"
+     ],
+     "url": "http://127.0.0.1:34629/before/survey.html",
+     "criteria": [
+      "2.4.3"
+     ]
+    },
+    {
+     "say": "Type it again",
+     "status": "ok",
+     "reason": "",
+     "warnings": [],
+     "control": "ev",
+     "selector": "#ev",
+     "tabs": 2,
+     "keys": [
+      "type 'test@example.com'"
+     ],
+     "url": "http://127.0.0.1:34629/before/survey.html",
+     "criteria": []
+    },
+    {
+     "say": "Send the form",
+     "status": "ok",
+     "reason": "",
+     "warnings": [],
+     "control": "submit",
+     "selector": "#submit",
+     "tabs": 1,
+     "keys": [
+      "Enter"
+     ],
+     "url": "http://127.0.0.1:34629/before/survey.html",
+     "criteria": []
+    }
+   ],
+   "blocked_at": 1
+  },
+  "survey/after": {
+   "task": "Vote in the city survey",
+   "mouse_ok": true,
+   "mouse_stopped_at": null,
+   "steps": [
+    {
+     "say": "Open the survey",
+     "status": "ok",
+     "reason": "",
+     "warnings": [],
+     "control": "SURVEY",
+     "selector": "#nav a[href='survey.html']",
+     "tabs": 19,
+     "keys": [
+      "Enter"
+     ],
+     "url": "http://127.0.0.1:34629/after/home.html",
+     "criteria": []
+    },
+    {
+     "say": "Pick Grand Park",
+     "status": "ok",
+     "reason": "",
+     "warnings": [],
+     "control": "Grand Park",
+     "selector": "#gp",
+     "tabs": 21,
+     "keys": [
+      "Space",
+      "ArrowDown",
+      "ArrowDown"
+     ],
+     "url": "http://127.0.0.1:34629/after/survey.html",
+     "criteria": []
+    },
+    {
+     "say": "Pick Vienna as the greenest city",
+     "status": "ok",
+     "reason": "",
+     "warnings": [],
+     "control": "cities of the world",
+     "selector": "#cc",
+     "tabs": 1,
+     "keys": [
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown"
+     ],
+     "url": "http://127.0.0.1:34629/after/survey.html",
+     "criteria": []
+    },
+    {
+     "say": "Pick the title Mrs.",
+     "status": "ok",
+     "reason": "",
+     "warnings": [],
+     "control": "Mrs.",
+     "selector": "#mrs",
+     "tabs": 1,
+     "keys": [
+      "Space",
+      "ArrowDown"
+     ],
+     "url": "http://127.0.0.1:34629/after/survey.html",
+     "criteria": []
+    },
+    {
+     "say": "Type a name",
+     "status": "ok",
+     "reason": "",
+     "warnings": [],
+     "control": "Name:",
+     "selector": "#n",
+     "tabs": 1,
+     "keys": [
+      "type 'Test Person'"
+     ],
+     "url": "http://127.0.0.1:34629/after/survey.html",
+     "criteria": []
+    },
+    {
+     "say": "Type an email address",
+     "status": "ok",
+     "reason": "",
+     "warnings": [],
+     "control": "eMail Address:",
+     "selector": "#em",
+     "tabs": 1,
+     "keys": [
+      "type 'test@example.com'"
+     ],
+     "url": "http://127.0.0.1:34629/after/survey.html",
+     "criteria": []
+    },
+    {
+     "say": "Type it again",
+     "status": "ok",
+     "reason": "",
+     "warnings": [],
+     "control": "Retype eMail:",
+     "selector": "#ev",
+     "tabs": 1,
+     "keys": [
+      "type 'test@example.com'"
+     ],
+     "url": "http://127.0.0.1:34629/after/survey.html",
+     "criteria": []
+    },
+    {
+     "say": "Send the form",
+     "status": "ok",
+     "reason": "",
+     "warnings": [],
+     "control": "submit",
+     "selector": "#submit",
+     "tabs": 1,
+     "keys": [
+      "Enter"
+     ],
+     "url": "http://127.0.0.1:34629/after/survey.html",
+     "criteria": []
+    }
+   ],
+   "blocked_at": null
+  }
+ },
+ "act": {
+  "rows": [
+   {
+    "rule": "oj04fd",
+    "case": "Passed Example 1",
+    "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/oj04fd/52be6331dc0978990a8b806a9a4a84bf738a43e1.html",
+    "expected": "passed",
+    "taskpath_fails_it": false,
+    "trap": null,
+    "axe_fails_it": false
+   },
+   {
+    "rule": "oj04fd",
+    "case": "Passed Example 2",
+    "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/oj04fd/95cf4fdf26825900e91a30eaf6c2235516db79f9.html",
+    "expected": "passed",
+    "taskpath_fails_it": false,
+    "trap": null,
+    "axe_fails_it": false
+   },
+   {
+    "rule": "oj04fd",
+    "case": "Passed Example 3",
+    "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/oj04fd/b44aa294df6f0de62f11f6ae732087d92c90b448.html",
+    "expected": "passed",
+    "taskpath_fails_it": false,
+    "trap": null,
+    "axe_fails_it": false
+   },
+   {
+    "rule": "oj04fd",
+    "case": "Passed Example 4",
+    "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/oj04fd/dd9628d86628e285fe99ce98efdacbe441c20ca5.html",
+    "expected": "passed",
+    "taskpath_fails_it": false,
+    "trap": null,
+    "axe_fails_it": false
+   },
+   {
+    "rule": "oj04fd",
+    "case": "Failed Example 1",
+    "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/oj04fd/f1c9efb4c8d1b5f7870c693bce2e6ca046dd768d.html",
+    "expected": "failed",
+    "taskpath_fails_it": true,
+    "trap": null,
+    "axe_fails_it": false
+   },
+   {
+    "rule": "oj04fd",
+    "case": "Inapplicable Example 1",
+    "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/oj04fd/90789ad82a761b7697418e8cb403db103f0925a2.html",
+    "expected": "inapplicable",
+    "taskpath_fails_it": false,
+    "trap": null,
+    "axe_fails_it": false
+   },
+   {
+    "rule": "oj04fd",
+    "case": "Inapplicable Example 2",
+    "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/oj04fd/b12f1f45eef29c30197ca3bda79d793cd90eeadd.html",
+    "expected": "inapplicable",
+    "taskpath_fails_it": false,
+    "trap": null,
+    "axe_fails_it": false
+   },
+   {
+    "rule": "80af7b",
+    "case": "Passed Example 1",
+    "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/96eb4b26010e8c598cb659108dbc34ca0abd82f9.html",
+    "expected": "passed",
+    "taskpath_fails_it": false,
+    "trap": null,
+    "axe_fails_it": false
+   },
+   {
+    "rule": "80af7b",
+    "case": "Passed Example 2",
+    "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/fb76f71a94bf95f5cfef22f3db6655e7b0a57b0c.html",
+    "expected": "passed",
+    "taskpath_fails_it": false,
+    "trap": null,
+    "axe_fails_it": false
+   },
+   {
+    "rule": "80af7b",
+    "case": "Passed Example 3",
+    "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/4b93a866e14ad4c9ed8efa13c080a1e05350fa2f.html",
+    "expected": "passed",
+    "taskpath_fails_it": false,
+    "trap": null,
+    "axe_fails_it": false
+   },
+   {
+    "rule": "80af7b",
+    "case": "Passed Example 4",
+    "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/ab24c77ed9daefc8fa1650aedf0d1c6438460243.html",
+    "expected": "passed",
+    "taskpath_fails_it": false,
+    "trap": {
+     "exit": "Control+m"
+    },
+    "axe_fails_it": false
+   },
+   {
+    "rule": "80af7b",
+    "case": "Passed Example 5",
+    "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/e3902f01b8589702925be6d97f9542895ef3c76d.html",
+    "expected": "passed",
+    "taskpath_fails_it": false,
+    "trap": {
+     "exit": "Control+m"
+    },
+    "axe_fails_it": false
+   },
+   {
+    "rule": "80af7b",
+    "case": "Passed Example 6",
+    "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/b92b5214d2b2214b89fb9812b389536759701790.html",
+    "expected": "passed",
+    "taskpath_fails_it": true,
+    "trap": {
+     "exit": null
+    },
+    "axe_fails_it": false
+   },
+   {
+    "rule": "80af7b",
+    "case": "Passed Example 7",
+    "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/d2f5325f3fd5ddde38cd677a5ca36ba0d762fb84.html",
+    "expected": "passed",
+    "taskpath_fails_it": true,
+    "trap": {
+     "exit": null
+    },
+    "axe_fails_it": false
+   },
+   {
+    "rule": "80af7b",
+    "case": "Failed Example 1",
+    "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/f5ea9fd3b681971b2af4953fae9bb2d319a203c6.html",
+    "expected": "failed",
+    "taskpath_fails_it": true,
+    "trap": {
+     "exit": null
+    },
+    "axe_fails_it": false
+   },
+   {
+    "rule": "80af7b",
+    "case": "Failed Example 2",
+    "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/0ec0e93e7f8ffca39e1eb58a4a8503f1bd4cb145.html",
+    "expected": "failed",
+    "taskpath_fails_it": true,
+    "trap": {
+     "exit": null
+    },
+    "axe_fails_it": false
+   },
+   {
+    "rule": "80af7b",
+    "case": "Failed Example 3",
+    "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/7dcc4ae00712889d448ecbcba200e032dca59bf0.html",
+    "expected": "failed",
+    "taskpath_fails_it": true,
+    "trap": {
+     "exit": null
+    },
+    "axe_fails_it": false
+   },
+   {
+    "rule": "80af7b",
+    "case": "Failed Example 4",
+    "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/8fba3918b361f251dab4c19bec8eddc5624218ee.html",
+    "expected": "failed",
+    "taskpath_fails_it": true,
+    "trap": {
+     "exit": null
+    },
+    "axe_fails_it": false
+   },
+   {
+    "rule": "80af7b",
+    "case": "Failed Example 5",
+    "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/62fd24e73ea55f55ad45de392128a816a6f03526.html",
+    "expected": "failed",
+    "taskpath_fails_it": true,
+    "trap": {
+     "exit": null
+    },
+    "axe_fails_it": false
+   },
+   {
+    "rule": "80af7b",
+    "case": "Inapplicable Example 1",
+    "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/16dddd8ac5c419caba2c709b1b1f49cc5759e63c.html",
+    "expected": "inapplicable",
+    "taskpath_fails_it": false,
+    "trap": null,
+    "axe_fails_it": false
+   },
+   {
+    "rule": "80af7b",
+    "case": "Inapplicable Example 2",
+    "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/6e3dcc2f3612826dd3d8589c4e2951ad7a3e4dd7.html",
+    "expected": "inapplicable",
+    "taskpath_fails_it": false,
+    "trap": null,
+    "axe_fails_it": false
+   },
+   {
+    "rule": "80af7b",
+    "case": "Inapplicable Example 3",
+    "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/9d47dcc67abbcb177876ce082ae073947cc7135d.html",
+    "expected": "inapplicable",
+    "taskpath_fails_it": false,
+    "trap": null,
+    "axe_fails_it": false
+   },
+   {
+    "rule": "80af7b",
+    "case": "Inapplicable Example 4",
+    "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/30ffb2991af4d1727223409c9f1235e44acc1c13.html",
+    "expected": "inapplicable",
+    "taskpath_fails_it": false,
+    "trap": null,
+    "axe_fails_it": false
+   },
+   {
+    "rule": "oj04fd",
+    "case": "Passed Example 4",
+    "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/oj04fd/8f296b7a417523e9c769761dd41b703c75d90019.html",
+    "expected": "passed",
+    "taskpath_fails_it": false,
+    "trap": null,
+    "axe_fails_it": false
+   },
+   {
+    "rule": "oj04fd",
+    "case": "Inapplicable Example 2",
+    "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/oj04fd/eb4f387bfa2459fb12dc5b0cbda478238b3eeeda.html",
+    "expected": "inapplicable",
+    "taskpath_fails_it": false,
+    "trap": null,
+    "axe_fails_it": false
+   }
+  ],
+  "80af7b": {
+   "taskpath": {
+    "found": 5,
+    "missed": 0,
+    "false_alarm": 2,
+    "right_pass": 9
+   },
+   "axe": {
+    "found": 0,
+    "missed": 5,
+    "false_alarm": 0,
+    "right_pass": 11
+   }
+  },
+  "oj04fd": {
+   "taskpath": {
+    "found": 1,
+    "missed": 0,
+    "false_alarm": 0,
+    "right_pass": 8
+   },
+   "axe": {
+    "found": 0,
+    "missed": 1,
+    "false_alarm": 0,
+    "right_pass": 8
+   }
+  }
+ }
+}
